@@ -1,0 +1,35 @@
+{
+  "common": {
+    "next": "下一步",
+    "skip": "跳过",
+    "profile": "个人中心",
+    "discover": "发现",
+    "chat": "聊天", 
+    "home": "首页"
+  },
+  "onboarding": {
+    "welcome_title": "欢迎来到 Kage 的世界。",
+    "welcome_subtitle1": "Kage 是你的\"另一个自己\"。用你喜欢的风格来创造吧。",
+    "welcome_subtitle2": "Kage 会代替你，去寻找志同道合的伙伴。",
+    "welcome_subtitle3": "找到感兴趣的人后，你可以亲自和对方聊天。",
+    "style_selection": "分身风格选择",
+    "anime_style": "动漫风格",
+    "chibi_style": "萌宠风格",
+    "realistic_style": "写实风格",
+    "customization": "基础外观自定义",
+    "interest_tags": "兴趣标签选择",
+    "personality_tuning": "性格设定",
+    "speech_style": "Kage 的说话方式？",
+    "energy_level": "Kage 的情绪基调？",
+    "social_style": "Kage 的社交风格？",
+    "polite": "礼貌",
+    "friendly": "亲切",
+    "cool": "酷酷的",
+    "calm": "沉稳",
+    "normal": "普通",
+    "high_energy": "高能量",
+    "listener": "善于倾听",
+    "talkative": "健谈",
+    "balanced": "平衡型"
+  }
+}

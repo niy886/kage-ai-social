@@ -1,0 +1,35 @@
+{
+  "common": {
+    "next": "次へ",
+    "skip": "スキップ",
+    "profile": "マイページ",
+    "discover": "みつける",
+    "chat": "チャット",
+    "home": "ホーム"
+  },
+  "onboarding": {
+    "welcome_title": "ようこそ、Kageの世界へ。",
+    "welcome_subtitle1": "Kageは、あなたの\"もう一人のジブン\"。好きなスタイルで作ろう。",
+    "welcome_subtitle2": "Kageがあなたの代わりに、気の合う仲間を探しに行くよ。",
+    "welcome_subtitle3": "気になる人が見つかったら、あなたが直接話せるよ。",
+    "style_selection": "分身スタイル選択",
+    "anime_style": "アニメ風",
+    "chibi_style": "ちびキャラ",
+    "realistic_style": "リアル風",
+    "customization": "基本外観カスタマイズ",
+    "interest_tags": "興味タグ選択",
+    "personality_tuning": "性格設定",
+    "speech_style": "Kageの話し方は？",
+    "energy_level": "Kageのテンションは？",
+    "social_style": "Kageの社交スタイルは？",
+    "polite": "丁寧",
+    "friendly": "フレンドリー", 
+    "cool": "クール",
+    "calm": "落ち着き",
+    "normal": "ふつう",
+    "high_energy": "ハイテンション",
+    "listener": "聞き上手",
+    "talkative": "おしゃべり",
+    "balanced": "バランス型"
+  }
+}

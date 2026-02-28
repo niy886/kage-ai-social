@@ -1,0 +1,35 @@
+{
+  "common": {
+    "next": "Next",
+    "skip": "Skip",
+    "profile": "My Page",
+    "discover": "Discover", 
+    "chat": "Chat",
+    "home": "Home"
+  },
+  "onboarding": {
+    "welcome_title": "Welcome to the world of Kage.",
+    "welcome_subtitle1": "Kage is your \"another self\". Create it in your favorite style.",
+    "welcome_subtitle2": "Kage will find like-minded friends on your behalf.",
+    "welcome_subtitle3": "When you find someone interesting, you can chat directly.",
+    "style_selection": "Avatar Style Selection",
+    "anime_style": "Anime Style",
+    "chibi_style": "Chibi Style", 
+    "realistic_style": "Realistic Style",
+    "customization": "Basic Appearance Customization",
+    "interest_tags": "Interest Tags Selection",
+    "personality_tuning": "Personality Tuning",
+    "speech_style": "Kage's speaking style?",
+    "energy_level": "Kage's energy level?",
+    "social_style": "Kage's social style?",
+    "polite": "Polite",
+    "friendly": "Friendly",
+    "cool": "Cool",
+    "calm": "Calm",
+    "normal": "Normal", 
+    "high_energy": "High Energy",
+    "listener": "Good Listener",
+    "talkative": "Talkative",
+    "balanced": "Balanced"
+  }
+}
